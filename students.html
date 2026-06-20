@@ -1,0 +1,36 @@
+<div class="container">
+
+    <h2>Student List</h2>
+
+    <input
+        type="text"
+        placeholder="Search Student"
+        ng-model="searchText">
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Action</th>
+        </tr>
+
+        <tr ng-repeat="student in students | filter:searchText">
+
+            <td>{{student.name}}</td>
+
+            <td>{{student.course}}</td>
+
+            <td>
+                <button
+                    class="delete-btn"
+                    ng-click="deleteStudent($index)">
+                    Delete
+                </button>
+            </td>
+
+        </tr>
+
+    </table>
+
+</div>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html ng-app="studentApp">
+  
+  <head>
+    <title>
+      Student Management SPA
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js">
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js">
+    </script>
+    <script src="app.js">
+    </script>
+  </head>
+  
+  <body>
+    <nav>
+      <H5>
+        <a href="#!/">
+          Home
+
+          
+        </a>
+        <a href="#!/add">
+          Add Student
+        </a>
+        <a href="#!/students">
+          Students
+        </a>
+      </H5>
+    </nav>
+    <div ng-view>
+    </div>
+  </body>
+
+</html>

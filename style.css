@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+nav {
+    font-family: "Poppins", sans-serif;
+}
+:root {
+    --primary: #1f3a5f;
+    --secondary: #2f5d8a;
+    --accent: #4ea1d3;
+
+    --bg: #f4f7fb;
+    --card: #ffffff;
+
+    --text: #1c1c1c;
+    --muted: #6b7280;
+
+    --danger: #e63946;
+    --success: #2a9d8f;
+
+    --radius: 12px;
+
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+    --shadow-md: 0 10px 25px rgba(0,0,0,0.12);
+
+    --transition: all 0.25s ease;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    padding: 18px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: var(--shadow-sm);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+
+    margin: 0 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    position: relative;
+    transition: var(--transition);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0%;
+    height: 2px;
+
+    background: var(--accent);
+    transition: var(--transition);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* =========================
+   CONTAINER (CARD STYLE)
+========================= */
+.container {
+    width: min(95%, 1100px);
+    margin: 40px auto;
+
+    background: var(--card);
+    padding: 25px;
+
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2 {
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+/* =========================
+   INPUTS
+========================= */
+input {
+    width: 100%;
+    padding: 12px 14px;
+
+    margin: 10px 0;
+
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+
+    outline: none;
+    transition: var(--transition);
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(78,161,211,0.2);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
+    color: white;
+
+    border: none;
+    padding: 10px 16px;
+
+    border-radius: var(--radius);
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background: var(--danger);
+}
+
+.delete-btn:hover {
+    background: #c1121f;
+}
+
+/* =========================
+   TABLE (PRO DASHBOARD STYLE)
+========================= */
+table {
+    width: 100%;
+    margin-top: 20px;
+
+    border-collapse: collapse;
+    overflow: hidden;
+
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+
+    text-align: left;
+    padding: 14px;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f1f7ff;
+}
+
+/* =========================
+   TABLE STRIPING
+========================= */
+tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 8px 0;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+.body{
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
